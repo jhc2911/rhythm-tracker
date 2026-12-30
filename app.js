@@ -1122,7 +1122,8 @@ function renderPackStatsTable() {
         'T.T.S. EXTENSION PACK V.2',
         'T.T.S. TETRA ENTERTAINMENT PACK V.1',
         'T.T.S. STELLAR BLADE PACK V.1',
-        'T.T.S. STELLAR BLADE PACK V.2'
+        'T.T.S. STELLAR BLADE PACK V.2',
+        'T.T.S. EXTENSION PACK V.3'
     ];
 
     const sortedPacks = Object.keys(packStatsMap).sort((a, b) => {
